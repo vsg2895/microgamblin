@@ -50,8 +50,8 @@ export default function BonusGroups({ sections }: { sections: BonusSection[] }) 
             <h3 id={`bonus-${section.slug}-heading`} className="flex min-w-0 items-center gap-2.5 font-display text-xl font-bold text-white">
               <span className="truncate">{section.name}</span>
               <span className="shrink-0 rounded-md bg-accent px-2 py-0.5 text-[12px] font-bold text-accent-ink">
-                {section.offers_count}
-                <span className="sr-only"> offers</span>
+                {section.offers.length} of {section.offers_count}
+                <span className="sr-only"> offers shown</span>
               </span>
             </h3>
             <Link
